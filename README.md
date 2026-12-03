@@ -3,7 +3,7 @@
 **Staff Software Development Engineer, Trellix (formerly McAfee)**
 LLM Agents & Automation | Python | C# / .NET | IIIT Bangalore | LJMU
 
-Bengaluru, IN · [vikash.mlengg@gmail.com](mailto:vikash.mlengg@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vikashachary/) · [GitHub](https://github.com/vikashachary/)
+Bengaluru, IN · [LinkedIn](https://www.linkedin.com/in/vikashachary/) · [GitHub](https://github.com/vikashachary/)
 
 ## About
 
@@ -44,4 +44,4 @@ At Trellix, I created LangGraph and Google A2A (Agent2Agent) tool-calling agents
 
 ## Contact
 
-Email [vikash.mlengg@gmail.com](mailto:vikash.mlengg@gmail.com), or reach me on [LinkedIn](https://www.linkedin.com/in/vikashachary/).
+The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/vikashachary/).
